@@ -51,4 +51,4 @@ Looking for a software development internship.
 
 ## Contact
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/juan-manuel-vianch%C3%A1-pineda-6050aa243)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](www.linkedin.com/in/juan-vianchá)
