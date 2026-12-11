@@ -1,8 +1,8 @@
-# Hi, I'm Juan Vianchá
+# Hi, I'm Juan Vianchá 👋
 
 Software developer focused on building clean, maintainable applications with Java and Spring Boot.
 
-Looking for a software development internship.
+🎯 Looking for a software development internship.
 
 ## Featured Projects
 
@@ -51,4 +51,4 @@ Looking for a software development internship.
 
 ## Contact
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](www.linkedin.com/in/juan-vianchá)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/juan-vianch%C3%A1)
